@@ -1,0 +1,105 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+#products-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    & .top-section{
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      & .container{
+        width: 35%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        & span{
+            font-family: sans-serif;
+            font-size: 16px;
+            color:lightslategray ;
+        }
+        & h5{
+            font-family: sans-serif;
+            font-size: 40px;
+            font-weight: 900;
+        }
+        & p{
+            line-height: 22px;
+            color: lightslategray;
+            font-family: sans-serif;
+            font-size: 16px;
+        }
+      }  
+    }
+    .bottom-section{
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        & .container{
+            width: 90%;
+            height: auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            & .container_card{
+                width: 32%;
+                & .btns{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 10px;
+                    & button{
+                        color: white;
+                        background-color: black;
+                        border: solid 2px cornsilk;
+                        padding: 10px 25px;
+                        cursor: pointer;
+                    }
+                }
+                & .image{
+                    width: 90%;
+                    & img{
+                        width: 100%;
+                    }
+                }
+                & .text{
+                    display: flex;
+                    text-align: center;
+                    flex-direction: column;
+                    gap: 10px;
+                    & span .fa-star{
+                        color: yellow;
+                    }
+                    & span .fa-heart{
+                        color: red;
+                    }
+                     & h5{
+                        font-family: sans-serif;
+                        font-size: 22px;
+                        font-weight: 300;
+                     }
+                    
+                     & p{
+                        color: lightslategrey;
+                     }
+                }
+            }
+        }
+    }
+}
+
+
+
